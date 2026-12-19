@@ -4,7 +4,7 @@ ali haider, ruqia, maisam, manizha
 # WAD lecture Cheat Sheet:  10 December 
 -**Students Name:
 -**1. Ruqia Rasooli   -roll# 055
--**2. Ali Haider Reza - roll# 050
+
 
 ## Chapter 14: Working with Databases
 
